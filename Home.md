@@ -1,4 +1,4 @@
-Welcome to the EnergyMonitor wiki!
+# Welcome to the EnergyMonitor wiki!
 
- =trying out the wiki=
-* like mediaWiki
+## EnergyMonitor is a Raspberry Pi Zero based monitoring solution that stores and visualizes data from heating,- and electrical systems
+
