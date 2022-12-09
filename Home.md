@@ -31,4 +31,19 @@ https://wiki.banana-pi.org/Getting_Started_with_M5/M2Pro
 
 :5. After download complete, power off safely and eject the SDcard.
 
+1. Get the Linux bsp source code
+ $  git clone https://github.com/BPI-SINOVOIP/BPI-M5-bsp
+2. Build the bsp source code
+Please read the source code [README.md](https://github.com/BPI-SINOVOIP/BPI-M5-bsp/blob/master/README.md)
+
+$ git clone https://github.com/BPI-SINOVOIP/BPI-M5-bsp
+$ git submodule update --init --recursive
+#./build.sh 1
+Install
+
+Get the image from [bpi](http://wiki.banana-pi.org/Banana_Pi_BPI-M5#Image_Release) and download it to the SD card. After finish, insert the SD card to PC
+
+# ./build.sh 6
+
+
 
