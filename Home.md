@@ -38,12 +38,18 @@ Please read the source code [README.md](https://github.com/BPI-SINOVOIP/BPI-M5-b
 
 $ git clone https://github.com/BPI-SINOVOIP/BPI-M5-bsp
 $ git submodule update --init --recursive
-#./build.sh 1
+./build.sh 1
 Install
 
 Get the image from [bpi](http://wiki.banana-pi.org/Banana_Pi_BPI-M5#Image_Release) and download it to the SD card. After finish, insert the SD card to PC
 
-# ./build.sh 6
+./build.sh 6
+
+# HA + Docker installatino
+
+As HA need to be installed directly on the maschine (they dont allow any addons if you run it inside a container), we have to install it like this:
+
+
 
 
 
